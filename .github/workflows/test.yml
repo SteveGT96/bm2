@@ -23,7 +23,7 @@ jobs:
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.3.9 # pin a known stable version
+          bun-version: 1.5.0 # pin a known stable version
 
       # Show Bun version only
       - name: Bun version
